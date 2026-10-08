@@ -1,12 +1,12 @@
-# MarkText User Guide
+# MarkCaptain User Guide
 
-[Wiki home](Home) · [简体中文](使用指南) · [Download](https://github.com/yulianjie/marktext-rs/releases/latest) · [Report an issue](https://github.com/yulianjie/marktext-rs/issues)
+[Wiki home](Home) · [简体中文](使用指南) · [Download](https://github.com/yulianjie/MarkCaptain/releases/latest) · [Report an issue](https://github.com/yulianjie/MarkCaptain/issues)
 
-This guide covers the Tauri edition published from [`yulianjie/marktext-rs`](https://github.com/yulianjie/marktext-rs).
+This guide covers the Tauri edition published from [`yulianjie/MarkCaptain`](https://github.com/yulianjie/MarkCaptain).
 
 ## 1. Install and launch
 
-Download the package for your platform from [GitHub Releases](https://github.com/yulianjie/marktext-rs/releases/latest):
+Download the package for your platform from [GitHub Releases](https://github.com/yulianjie/MarkCaptain/releases/latest):
 
 | Platform | Package |
 | --- | --- |
@@ -17,7 +17,7 @@ Download the package for your platform from [GitHub Releases](https://github.com
 
 Windows 11 normally includes WebView2. Windows 10 may need the Microsoft WebView2 Runtime. On macOS, follow the normal Gatekeeper prompts for an independently distributed app.
 
-MarkText saves documents to paths you choose and does not require an account. Save all open documents before updating the app.
+MarkCaptain saves documents to paths you choose and does not require an account. Save all open documents before updating the app.
 
 ## 2. Open documents and projects
 
@@ -83,13 +83,13 @@ HTTP endpoints are allowed on trusted local networks, but prompts and credential
 - Reuse an answer at the cursor, at the end of the document, over the selection, or in a new unsaved note.
 - Optional conversation history is local and disabled by default. It does not store API keys or images.
 
-The Agent cannot scan the general filesystem, run a shell, commit Git changes, search the web, or bypass review to save a document. See the [Writing Agent guide](https://github.com/yulianjie/marktext-rs/blob/master/docs/AI_AGENT.md) for the complete safety model.
+The Agent cannot scan the general filesystem, run a shell, commit Git changes, search the web, or bypass review to save a document. See the [Writing Agent guide](https://github.com/yulianjie/MarkCaptain/blob/master/docs/AI_AGENT.md) for the complete safety model.
 
 ## 7. Local projects and remote storage
 
-MarkText saves the local working copy first. Optional remote storage keeps local save status separate from remote sync status.
+MarkCaptain saves the local working copy first. Optional remote storage keeps local save status separate from remote sync status.
 
-- **MarkText Sync** connects to a self-hosted service.
+- **MarkCaptain Sync** connects to a self-hosted service.
 - **Git** supports repository validation, fetch, fast-forward pull, and non-force push. It does not reset, auto-commit, or force-push.
 - **WebDAV** uses ETags for safe conditional writes and refuses unsafe automatic overwrites when the remote version cannot be checked reliably.
 - **Storage plugins** are trusted native programs; install only providers you understand.
@@ -106,20 +106,20 @@ After changing a shortcut, image folder, or external tool path, test it with a t
 
 - **Help → Open Documentation** opens this project's Wiki.
 - **Help → Report an Issue** opens this project's issue tracker.
-- **Help → Check for Updates** is available only when a release has a verifiable updater feed. You can always check [Releases](https://github.com/yulianjie/marktext-rs/releases/latest) directly.
+- **Help → Check for Updates** is available only when a release has a verifiable updater feed. You can always check [Releases](https://github.com/yulianjie/MarkCaptain/releases/latest) directly.
 
 Before filing an issue, collect:
 
-1. the MarkText version, operating system, and package type;
+1. the MarkCaptain version, operating system, and package type;
 2. the shortest reliable reproduction steps;
 3. expected and actual behavior;
 4. screenshots or logs with private documents, API keys, authentication headers, and other secrets removed.
 
-Search [GitHub Issues](https://github.com/yulianjie/marktext-rs/issues) before opening a new report.
+Search [GitHub Issues](https://github.com/yulianjie/MarkCaptain/issues) before opening a new report.
 
 ## 10. Troubleshooting
 
-### MarkText does not start on Windows
+### MarkCaptain does not start on Windows
 
 Install or repair the WebView2 Runtime and retry the latest release. Managed devices may also have application execution policies.
 
@@ -135,6 +135,6 @@ System printing does not require Pandoc. Pandoc exports do require a separate Pa
 
 Check the endpoint, model ID, authentication mode, and network reachability. Local Ollama normally needs no API key; remote compatible endpoints may require a bearer key or custom header. Never paste credentials into an issue.
 
-### A file changed outside MarkText
+### A file changed outside MarkCaptain
 
 Compare the disk version with your unsaved content before overwriting either one. Save a separate copy first when the difference is unclear.
